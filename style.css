@@ -1,0 +1,137 @@
+/* Paleta de Colores
+   - Primario (Azul eléctrico): #007BFF
+   - Secundario (Verde): #28A745
+   - Fondo (Blanco): #FFFFFF
+   - Texto (Gris oscuro): #343A40
+*/
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #FFFFFF; /* Fondo Blanco */
+    color: #343A40; /* Texto Gris oscuro */
+    padding-top: 70px; /* Espacio para la barra de navegación fija */
+}
+
+/* --- Barra de Navegación --- */
+.navbar {
+    background-color: #007BFF !important; /* Asegura el color Primario */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+/* Botón Carrito en Navbar (Verde - Secundario) */
+.navbar .btn-secondary {
+    background-color: #28A745 !important;
+    border-color: #28A745 !important;
+    transition: background-color 0.3s ease;
+}
+
+.navbar .btn-secondary:hover {
+    background-color: #1e7e34 !important;
+    border-color: #1e7e34 !important;
+}
+
+/* --- Tarjetas de Producto (Cards) --- */
+.product-card {
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%; /* CLAVE para que todas las tarjetas sean del mismo alto */
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+    object-fit: contain; /* Mantiene la proporción sin recortar */
+    height: 200px;
+    padding: 15px;
+    background-color: #f8f9fa;
+}
+
+.card-body {
+    flex-grow: 1; 
+    display: flex;
+    flex-direction: column;
+}
+
+/* Truncamiento de texto para Título y Descripción (Asegura tarjetas uniformes) */
+.card-title, .card-text-description {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    -webkit-line-clamp: 2; /* Límite a 2 líneas */
+    min-height: 2.5em; /* Asegura espacio mínimo incluso si el título es corto */
+    line-height: 1.25;
+}
+
+.card-text-description {
+    font-size: 0.9rem;
+    color: #6c757d;
+    -webkit-line-clamp: 2; /* Límite a 2 líneas */
+    min-height: 2.5em; 
+    line-height: 1.25;
+    margin-bottom: 0.5rem;
+}
+
+.card-footer {
+    background-color: #fff;
+    border-top: none;
+    padding-top: 0.5rem;
+}
+
+/* Botón "Ver más" (Primario - Azul Eléctrico) */
+.btn-primary {
+    background-color: #007BFF !important;
+    border-color: #007BFF !important;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3 !important;
+    border-color: #0056b3 !important;
+}
+
+/* --- Modal de Producto --- */
+#modal-image {
+    max-height: 350px;
+    width: auto;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+/* --- Carrito (Offcanvas) --- */
+.cart-item {
+    border-bottom: 1px dashed #ced4da;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+/* Botón "Pagar" (Verde) */
+#paymentModal .modal-header, .btn-success {
+    background-color: #28A745 !important;
+    border-color: #28A745 !important;
+}
+
+/* Estilos para el formulario de pago */
+#paymentModal .modal-content {
+    border: 3px solid #28A745;
+}
+
+#paymentModal .modal-header {
+    border-bottom: none;
+}
